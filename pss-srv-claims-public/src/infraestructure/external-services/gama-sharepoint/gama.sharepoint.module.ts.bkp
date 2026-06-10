@@ -1,0 +1,37 @@
+import { Module } from "@nestjs/common";
+
+@Module({
+  imports: [
+    TypeOrmModule.forFeature([Claim, ClaimCause, ClaimStatus, ClaimType]),
+    AddressModule,
+    PoliceReportModule,
+    SignageModule,
+    DeclarantModule,
+    ThirdPartyInvolvedManagementModule,
+    DriverModule,
+    VehicleModule,
+    DocumentModule,
+    HttpModule,
+    UserModule,
+    TheftNotificationModule,
+  ],
+  controllers: [
+    ClaimTypeController,
+    ClaimCauseController,
+    ClaimDeclarationController,
+    ClaimMailerController,
+  ],
+  providers: [
+    LoggerService,
+    ClaimService,
+    ClaimStatusService,
+    ClaimCauseService,
+    ClaimTypeService,
+    ClaimDeclarationMailerService,
+    CommonMailerService,
+    _365ApiService,
+    ClaimMailerService,
+  ],
+  exports: [TypeOrmModule, ClaimService, ClaimCauseService, ClaimTypeService],
+})
+export class GamaSharepointModule {}

@@ -1,0 +1,50 @@
+.search-view {
+  margin-left: 356px;
+  height: 60vh;
+
+  .ant-input-search .ant-input-search-button {
+    height: 40px;
+    width: 44px;
+  }
+
+  .form_title {
+    padding-top: 12px;
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 22px;
+    color: #262626;
+  }
+
+  .form_subtitle {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 22px;
+    color: #262626;
+
+    width: '500px';
+  }
+
+  .divider {
+    margin-bottom: 240px;
+  }
+}
+
+@media only screen and (max-width: 576px) {
+  .search-view {
+    margin-left: 0px;
+
+    .divider {
+      margin-bottom: 80px;
+    }
+  }
+}
+
+@media only screen and (max-height: 870px) {
+  .search-view {
+    .divider {
+      margin-bottom: 80px;
+    }
+  }
+}

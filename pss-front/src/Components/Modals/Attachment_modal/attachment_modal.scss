@@ -1,0 +1,77 @@
+.attachment_modal {
+  .container {
+    width: 395px;
+  }
+
+  .btnBase {
+    height: 42px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 36px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+  }
+
+  .btnAttach {
+    @extend .btnBase;
+    border: 1px solid var(--Gama-Mobility, #ff5f00);
+  }
+
+  .btnCancel {
+    @extend .btnBase;
+    color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+    background-color: #ffffff;
+    border: 1px solid var(--Gama-Mobility, #ff5f00);
+  }
+
+  .buttonContainer {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    border-radius: 4px;
+  }
+
+  .uploadContainer {
+    width: 393px;
+    height: 95px;
+    display: flex;
+    margin: 23px auto;
+  }
+
+  .uploadContainerImage {
+    height: auto;
+    margin-bottom: 8px;
+  }
+
+  .uploadContainerText {
+    color: #828282;
+    font-size: 14px;
+    margin: 0;
+  }
+
+  .title {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    color: #2d2d2d;
+    font-size: 18px;
+    margin-bottom: 10px;
+  }
+  .subTitle {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-style: 'regular';
+    font-size: 16;
+    margin-bottom: 10px;
+    color: #434343;
+  }
+  .titleFile {
+    font-family: 'Roboto', Arial, Helvetica, sans-serif;
+    font-style: 'regular';
+    margin-bottom: 5px;
+    color: #262626;
+  }
+}

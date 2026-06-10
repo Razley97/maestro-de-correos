@@ -1,0 +1,102 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portal Clientes</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Montserrat', sans-serif;
+        background-color: #f0f0f0;
+      }
+      header {
+        width: 100%;
+      }
+      .img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .contenedorflex {
+        width: 100%;
+        max-width: 600px;
+        margin: 0 auto;
+        background-image: url('https://visual-resources.s3.amazonaws.com/Fondo.png');
+        padding: 20px;
+        box-sizing: border-box;
+      }
+      .item {
+        background-color: rgba(255, 255, 255, 0.9);
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        text-align: left;
+      }
+      .title {
+        font-size: 1.5em;
+        font-weight: bold;
+      }
+      a {
+        display: inline-block;
+        color: darkcyan;
+        text-decoration: none;
+      }
+      footer {
+        width: 100%;
+        max-width: 600px;
+        border-top: 15px solid #000000;
+        margin-top: 20px;
+        text-align: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <section class="contenedorflex">
+      <header>
+        <img
+          src="https://visual-resources.s3.amazonaws.com/Banner+mobility_V3.png"
+          alt=""
+          class="img"
+        />
+      </header>
+      <div class="item">
+        <h1 class="title">Estimado (a): {{declarantName}}</h1>
+        <br />
+        <br />
+        <p>
+          Informamos que el siniestro
+          <b
+            >Patente {{devicecId}} seguimiento N° {{shortId}} de fecha:
+            {{claimDate}}</b
+          >
+          se encuentra EN PROCESO.
+        </p>
+        <br />
+        {{!--
+        <ul>
+          {{#each documents}}
+          <li>
+            <a href="{{this.url}}">{{this.documentType}}</a>
+          </li>
+          {{/each}}
+        </ul>
+        --}} Saludos Cordiales
+        <br />
+        <br />
+        Gama Leasing
+        <br />
+        <br />
+        Declaración de siniestro:
+        <br />
+        <a href="{{anexoaUrl}}">{{filename}}</a>
+      </div>
+      <footer class="footer">
+        <!-- Add footer content here -->
+      </footer>
+    </section>
+  </body>
+</html>

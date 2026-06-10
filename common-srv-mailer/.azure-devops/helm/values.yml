@@ -1,0 +1,20 @@
+config:
+  name: __REPO_NAME__-config
+  data:
+    # Configuration values can be set as key-value properties
+    AWS_REGION: us-west-2
+    APP_PORT: "3000"
+    TIMEZONE: 'America/Santiago'
+
+secret:
+  name: __REPO_NAME__-secret
+  data:
+    NODE_ENV: __NODE_ENV__
+    DB_HOST: __DB_HOST__
+    DB_PORT: __DB_PORT__
+    DB_USER: __DB_USER__
+    DB_PASSWORD: __DB_PASSWORD__
+    DB_DATABASE: __DB_DATABASE__
+    DB_LOGGING: __DB_LOGGING__
+    DB_SYNCHRONIZE: __DB_SYNCHRONIZE__
+    # Values must be encoded as base64 (for example: echo -n 'SOME_SECRET' | base64)

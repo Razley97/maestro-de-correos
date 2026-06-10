@@ -1,0 +1,11 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.ant-input-outlined {
+  background-color: #f5f5f5;
+}
+
+.phoneNumberInput .ant-input-group-wrapper-outlined .ant-input-group-addon {
+  background-color: #f5f5f5;
+}

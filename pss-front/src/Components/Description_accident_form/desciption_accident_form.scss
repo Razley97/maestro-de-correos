@@ -1,0 +1,45 @@
+.description_accident_form {
+  .title {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 29px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--Neutral-10, #262626);
+    margin-top: 24px;
+  }
+
+  .sub_title {
+    color: var(--Neutral-10, #262626);
+    font-family: Roboto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px; /* 157.143% */
+  }
+}
+
+.btn_footer_modal {
+  display: flex;
+  justify-content: center;
+  margin-top: 24px;
+
+  .btnGoTheft {
+    display: flex;
+    height: 38px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 36px;
+    border: 1px solid var(--Gama-Mobility, #ff5f00);
+    // color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+    margin-top: 24px;
+  }
+}

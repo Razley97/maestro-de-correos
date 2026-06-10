@@ -1,0 +1,63 @@
+.classRowAdjunto {
+  margin-top: 17px !important;
+  border: none;
+  border-radius: 8px;
+  background: var(--Neutral-2, #fafafa);
+  padding: 13px;
+  max-width: 98%;
+  .ant-col {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+  .btn_add {
+    display: flex;
+    height: 38px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+  }
+
+  .btn_add_disbled {
+    display: flex;
+    height: 38px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    color: var(--Gama-Mobility, #595959) !important;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+  }
+
+  .upload_disabled {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    color: var(--Gama-Mobility, #595959) !important;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+  }
+
+  .crob_link {
+    color: blue;
+    text-decoration: underline !important;
+  }
+}

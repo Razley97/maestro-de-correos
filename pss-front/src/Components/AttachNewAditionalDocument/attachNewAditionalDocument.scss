@@ -1,0 +1,66 @@
+.modalOne {
+  margin: 20px;
+
+  .controls {
+    margin-top: 10px;
+    .btn_calcel {
+      display: flex;
+      width: 100%;
+      height: 38px;
+      padding: 10px 32px;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      border: none;
+      color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+      background-color: #ffffff;
+      border: 1px solid var(--Gama-Mobility, #ff5f00);
+      border-radius: 36px;
+      font-family: Montserrat;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 22px;
+    }
+
+    .btn_confirm {
+      display: flex;
+      height: 38px;
+      width: 100%;
+      padding: 10px 32px;
+      justify-content: center;
+      align-items: center;
+      gap: 4px;
+      border: none;
+      background-color: #ff5f00;
+      border-radius: 36px;
+      font-family: Montserrat;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 22px;
+      color: #fff;
+    }
+  }
+
+  .upload_file {
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+    height: 90px;
+    // padding: 10px 40px;
+    margin: 20px 0px 20px 0px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    border: 1px solid #e0e0e0;
+
+    color: #969696;
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 22px;
+  }
+}

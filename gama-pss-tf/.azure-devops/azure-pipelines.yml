@@ -1,0 +1,51 @@
+trigger:
+  branches:
+    include:
+      - release
+      - testing
+      - develop
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+  - name: env
+    ${{ if eq(variables['Build.SourceBranchName'], 'develop') }}:
+      value: develop
+    ${{ if eq(variables['Build.SourceBranchName'], 'testing') }}:
+      value: testing
+    ${{ if eq(variables['Build.SourceBranchName'], 'release') }}:
+      value: release
+
+stages:
+  - stage: DevelopStage
+    condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'develop'))
+    jobs:
+      - template: terraform-template.yml
+        parameters:
+          branch: develop
+          environment: ${{ variables.env }}
+          aws_credentials: "${{ variables.AWS_SC }}"
+          variablegroups:
+            - name: ${{ variables.env }}-aws
+            - name: gama-rac-backend-env-${{ variables.env }}
+
+  - stage: TestingStage
+    condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'testing'))
+    jobs:
+      - template: terraform-template.yml
+        parameters:
+          branch: testing
+          env:
+            AWS_ACCESS_KEY_ID: $(AWS_ACCESS_KEY_ID)
+            AWS_SECRET_ACCESS_KEY: $(AWS_SECRET_ACCESS_KEY)
+
+  - stage: ReleaseStage
+    condition: and(succeeded(), eq(variables['Build.SourceBranchName'], 'release'))
+    jobs:
+      - template: terraform-template.yml
+        parameters:
+          branch: release
+          env:
+            AWS_ACCESS_KEY_ID: $(AWS_ACCESS_KEY_ID)
+            AWS_SECRET_ACCESS_KEY: $(AWS_SECRET_ACCESS_KEY)

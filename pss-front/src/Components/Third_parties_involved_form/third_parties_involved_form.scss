@@ -1,0 +1,68 @@
+.third_parties_involved_form {
+  .title {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 29px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--Neutral-10, #262626);
+    margin-top: 24px;
+  }
+
+  .sub_title {
+    color: var(--Neutral-10, #262626);
+    font-family: Roboto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px; /* 157.143% */
+  }
+
+  .btnSave {
+    display: flex;
+    height: 38px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 36px;
+    border: 1px solid var(--Gama-Mobility, #ff5f00);
+    // color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+    margin-top: 24px;
+  }
+
+  .btn_footer_modal {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 24px;
+  }
+
+  .btn_add {
+    display: flex;
+    height: 38px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+    background-color: #ffffff;
+    border: 1px solid var(--Gama-Mobility, #ff5f00);
+    border-radius: 36px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+  }
+}
+
+.ant-form-item-control-input-content {
+  width: 100% !important;
+}

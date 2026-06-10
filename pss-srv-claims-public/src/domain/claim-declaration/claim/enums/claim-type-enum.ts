@@ -1,0 +1,5 @@
+export enum ClaimTypeEnum {
+  CARJACKING = 'ROBO',
+  DAMAGE = 'DAÑO',
+  DAMAGE_TO_THIRD_PARTIES = 'SOLO DAÑOS A TERCEROS',
+}

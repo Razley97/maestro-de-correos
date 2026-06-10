@@ -1,0 +1,109 @@
+.attach_document_tracking {
+  flex-grow: 1;
+  padding: 40px 80px 40px;
+
+  .title {
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 29px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--Neutral-10, #262626);
+    margin-top: 24px;
+  }
+
+  .subtitle,
+  .subtitle-2 {
+    font-family: Roboto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 22px;
+    /* 157.143% */
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--Neutral-10, #595959);
+
+    .text_time {
+      color: var(--Neutral-10, #262626);
+      font-family: Roboto;
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 22px;
+    }
+  }
+
+  .subtitle-2 {
+    margin-bottom: 50px;
+  }
+
+  .classLabel {
+    color: #141414;
+    font-family: Roboto;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 22px;
+    /* 157.143% */
+  }
+
+  .btn_add {
+    display: flex;
+    height: 38px;
+    padding: 10px 10px !important;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+    background-color: #fafafa;
+    // border: 1px solid var(--Gama-Mobility, #ff5f00);
+    border-radius: 36px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+  }
+
+  .btn_add_disbled {
+    padding: 10px 10px !important;
+  }
+
+  .classRowAdjunto {
+    margin-top: 17px !important;
+    border: none;
+    border-radius: 8px;
+    background: var(--Neutral-2, #fafafa);
+    padding: 13px;
+    max-width: 100%;
+  }
+
+  .btnHome {
+    display: flex;
+    height: 38px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border: none;
+    color: var(--Gama-Mobility, var(--Gama-Mobility, #ffffff));
+    background-color: #ff5f00;
+    border: 1px solid var(--Gama-Mobility, #ff5f00);
+    border-radius: 36px;
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+    width: 240px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .attach_document_tracking {
+    padding: 20px 10px;
+  }
+}

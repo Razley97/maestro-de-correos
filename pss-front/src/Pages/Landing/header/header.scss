@@ -1,0 +1,104 @@
+.landing-header-component {
+  .landing-header {
+    padding: 30px;
+    background-color: black;
+    color: white;
+    * {
+      font-size: 18px;
+    }
+
+    .content {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+
+      .content_right {
+        display: none;
+      }
+
+      @media (min-width: 900px) {
+        .content_right {
+          display: flex;
+          gap: 10px;
+        }
+      }
+    }
+  }
+
+  .introduction {
+    background: linear-gradient(-90deg, rgba(39, 39, 43, 0.7) 6.88%, rgba(39, 39, 43, 0.7) 92.95%), url('../../../Assets/images/introduction_bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    font-size: 30px;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 100vh;
+
+    * {
+      color: white;
+    }
+
+    .ingresarAlPortal {
+      padding-top: 30px;
+      .btn {
+        border-radius: 36px;
+        background: rgb(255, 95, 0);
+        padding: 8px 32px;
+        justify-content: center;
+        align-items: center;
+        gap: 8px;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: 22px;
+        display: block;
+        text-align: center;
+      }
+
+      @media (min-width: 800px) {
+        .btn {
+          display: inline;
+          width: auto;
+        }
+      }
+    }
+
+    .welcome-message {
+      color: var(--Tripp-complementario, #fafaff);
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+      font-size: 40px;
+      text-align: center;
+    }
+
+    .introduction-message {
+      text-align: center;
+    }
+
+    @media (min-width: 800px) {
+      height: auto;
+      padding-top: 250px;
+      padding-bottom: 250px;
+      .welcome-message {
+        text-align: left;
+        font-size: 50px;
+      }
+      .introduction-message {
+        text-align: left;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      height: auto;
+      padding-top: 250px;
+      padding-bottom: 250px;
+      .welcome-message {
+        font-size: 60px;
+      }
+    }
+  }
+}

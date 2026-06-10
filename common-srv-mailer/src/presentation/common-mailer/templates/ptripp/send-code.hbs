@@ -1,0 +1,105 @@
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Portal Tripp</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Montserrat', sans-serif;
+        background-color: #f0f0f0;
+      }
+      .contenedorflex {
+        width: 100%;
+        max-width: 600px;
+        margin: 20px auto; /* Espaciado alrededor del contenedor */
+        background-color: #D9D9D9;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+      header {
+        width: 100%;
+        background-color: #ffffff; /* Fondo blanco */
+      }
+      .img {
+        width: 100%;
+        height: auto;
+        display: block;
+      }
+      .item {
+        background-color: rgba(255, 255, 255, 0.9);
+        padding: 40px 20px; /* Espaciado interno */
+        margin: 20px; /* Espaciado externo */
+        text-align: center;
+        border-radius: 10px;
+      }
+      .title {
+        font-size: 1.8em;
+        font-weight: bold;
+        color: #333333;
+        margin-bottom: 20px;
+      }
+      p {
+        font-size: 1em;
+        color: #666666;
+        margin: 10px 0;
+      }
+      a {
+        display: inline-block;
+        font-size: 1em;
+        font-weight: bold;
+        color: #6a1b9a;
+        text-decoration: none;
+        margin-top: 20px;
+      }
+      .footer {
+        width: 100%;
+        background-color: #000000 !important;
+        color: #ffffff;
+        text-align: center;
+        padding: 15px 0;
+        font-size: 0.9em;
+        margin-top: 20px;
+      }
+      footer a {
+        color: #ffffff;
+        text-decoration: none;
+        margin: 0 10px;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+    </style>
+  </head>
+  <body>
+    <section class="contenedorflex">
+      <!-- Header -->
+      <header>
+        <img
+          src="https://visual-resources.s3.amazonaws.com/banner-tripp.png"
+          alt="Tripp Banner"
+          class="img"
+        />
+      </header>
+      <!-- Contenido central -->
+      <div class="item">
+        <b class="title">Código para iniciar sesión</b>
+        <p>Por favor utiliza este código para acceder</p>
+        <p><strong>Correo:</strong></p>
+        <p>{{customerEmail}}</p>
+        <p><strong>Código:</strong></p>
+        <p style="font-size: 1.8em; font-weight: bold; color: #333333; letter-spacing: 2px;">{{code}}</p>
+        <p>Ingresa al enlace para actualizar la contraseña, este tiene una duración de 24 hrs.</p>
+        <a href="{{loginUrl}}">Ingresar acá</a>
+      </div>
+      <!-- Footer -->
+      <footer class="footer">
+        <a href="https://www.gamaleasing.cl/legalWarning">Avisos Legales</a> |
+        <a href="https://www.gamaleasing.cl/privacyPolices">Políticas de Privacidad</a> |
+        <a href="https://www.gamaleasing.cl/complaints">Canal de Denuncias</a>
+      </footer>
+    </section>
+  </body>
+</html>

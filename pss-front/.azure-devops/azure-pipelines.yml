@@ -1,0 +1,98 @@
+trigger:
+  branches:
+    include:
+      - release
+      - testing
+      - develop
+      - main
+
+pool:
+  vmImage: 'ubuntu-latest'
+
+variables:
+  - ${{ if eq(variables['Build.SourceBranchName'], 'develop') }}:
+      - name: env
+        value: develop
+      - name: name_s3
+        value: 'develop-'
+  - ${{ if eq(variables['Build.SourceBranchName'], 'testing') }}:
+      - name: env
+        value: testing
+      - name: name_s3
+        value: 'testing-'
+  - ${{ if eq(variables['Build.SourceBranchName'], 'release') }}:
+      - name: env
+        value: release
+      - name: name_s3
+        value: 'release-'
+  - ${{ if eq(variables['Build.SourceBranchName'], 'main') }}:
+      - name: env
+        value: main
+      - name: name_s3
+        value: 'prod-'
+
+resources:
+  repositories:
+    - repository: template-gama-front
+      name: template-gama-front
+      type: git
+      ref: development
+    - repository: self
+
+stages:
+  - stage: build
+    displayName: build
+    variables:
+      - name: ${{ variables.env }}-aws
+      - group: ${{ variables.env }}-aws
+    jobs:
+      - job: buildAndPush
+        displayName: Build Docker & Push
+        variables:
+          - name: TAG
+            value: $(Build.BuildId)
+        pool:
+          vmImage: 'ubuntu-latest'
+        steps:
+          - task: NodeTool@0
+            inputs:
+              versionSpec: 18.18.0
+          - script: |
+              npm install
+              env && npm run build
+            displayName: run npm
+
+          - task: SonarCloudPrepare@1
+            displayName: 'Prepare analysis on SonarCloud'
+            inputs:
+              SonarCloud: sonar-gama-pss-front
+              organization: gamaleasing
+              scannerMode: CLI
+              configMode: manual
+              cliProjectKey: gamaleasing_pss-front
+              cliProjectName: pss-front
+
+          - task: SonarCloudAnalyze@1
+
+          - script: |
+              rm -rf node_modules
+            displayName: delete nodemodule
+
+          - task: ArchiveFiles@2
+            inputs:
+              rootFolderOrFile: '$(build.sourcesDirectory)'
+              includeRootFolder: false
+
+          - task: PublishBuildArtifacts@1
+            inputs:
+              PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+              ArtifactName: 'drop'
+              publishLocation: 'Container'
+
+  - template: tmpl/AWS/s3/s3-${{ variables.env }}.yml@template-gama-front
+    parameters:
+      environment: ${{ variables.env }}
+      name: ${{variables.name_s3}}gama-pss-front
+      dependsOn: 'build'
+      variablegroups:
+        - name: ${{ variables.env }}-aws

@@ -1,0 +1,20 @@
+config:
+  name: __REPO_NAME__-config
+  data:
+    # Configuration values can be set as key-value properties
+    BX_LOG_LEVEL: info
+    WS_TIMEOUT: "360"
+    AWS_REGION: us-west-2
+    APP_PORT: "3000"
+    ENVIROMENT: __ENVIROMENT__
+    AWS_SDK_LOAD_CONFIG: "1"
+
+secret:
+  name: __REPO_NAME__-secret
+  data:
+    # Values must be encoded as base64 (for example: echo -n 'SOME_SECRET' | base64)
+    PORT: __PORT__
+    ZAPI_KEY: __ZAPIKEY__
+    ZCLIENT_ID: __ZCLIENT_ID__
+    ZCLIENT_SECRET: __ZCLIENT_SECRET__
+    ZREFRESH_TOKEN: __ZREFRESH_TOKEN__

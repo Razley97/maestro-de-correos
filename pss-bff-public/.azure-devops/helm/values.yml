@@ -1,0 +1,20 @@
+config:
+  name: __REPO_NAME__-config
+  data:
+    # Configuration values can be set as key-value properties
+    AWS_REGION: us-west-2
+    APP_PORT: "3000"
+    TIMEZONE: 'America/Santiago'
+
+secret:
+  name: __REPO_NAME__-secret
+  data:
+    NODE_ENV: __NODE_ENV__
+    PSS_SERV_CLAIMS_URL: __PSS_SERV_CLAIMS_URL__
+    PSS_SERV_PROTECTED_CLAIM_URL: __PSS_SERV_PROTECTED_CLAIM_URL__
+    RECAPTCHA_SECRET_KEY: __RECAPTCHA_SECRET_KEY__
+    RECAPTCHA_VALIDATION_TURN_ON: __RECAPTCHA_VALIDATION_TURN_ON__
+    PSS_FRONT_API_KEY: __PSS_FRONT_API_KEY__
+    CRYPTOJS_KEY: __CRYPTOJS_KEY__
+    CORS_ALLOWED_ORIGINS: __CORS_ALLOWED_ORIGINS__
+    # Values must be encoded as base64 (for example: echo -n 'SOME_SECRET' | base64)

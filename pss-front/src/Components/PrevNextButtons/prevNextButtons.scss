@@ -1,0 +1,27 @@
+.btn-prevNext {
+  display: flex !important;
+  padding: 4px 32px !important;
+  justify-content: center !important;
+  align-items: center !important;
+  border-radius: 36px !important;
+  border: 1px solid var(--Gama-Mobility, #ff5f00);
+  color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+  font-family: Montserrat !important;
+  font-size: 16px !important;
+  font-style: normal !important;
+  font-weight: 600 !important;
+  line-height: 22px !important;
+}
+
+.move {
+  color: var(--Gama-Mobility, var(--Gama-Mobility, #ffffff)) !important;
+  cursor: pointer;
+  background-color: #ff5f00 !important;
+}
+
+.place {
+  display: flex;
+  justify-content: start;
+  flex-direction: row;
+  padding-bottom: 20px;
+}

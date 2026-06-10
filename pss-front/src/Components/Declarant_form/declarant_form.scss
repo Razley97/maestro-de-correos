@@ -1,0 +1,40 @@
+.declarant_form {
+  padding-bottom: 20px;
+  .cancel-btn {
+    display: flex;
+    height: 38px;
+    padding: 10px 32px;
+    justify-content: center;
+    align-items: center;
+    gap: 4px;
+    border-radius: 36px;
+    border: 1px solid var(--Gama-Mobility, #ff5f00);
+    color: var(--Gama-Mobility, var(--Gama-Mobility, #ff5f00));
+    font-family: Montserrat;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 22px;
+  }
+  .title {
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 29px;
+    letter-spacing: 0em;
+    text-align: left;
+    color: var(--Neutral-10, #262626);
+  }
+}
+
+.btn_delete::hover {
+  background-color: var(--Neutral-10, #262626);
+  color: var(--Neutral-00, #ffffff);
+}
+@media (max-width: 576px) {
+  .declarant_form {
+    .cancel-btn {
+      width: 200px;
+    }
+  }
+}

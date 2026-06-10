@@ -1,0 +1,19 @@
+.phone {
+  background-color: green($color: #000000);
+  .ant-input-group-addon {
+    color: #8c8c8c;
+    background-color: #f5f5f5;
+  }
+  .ant-input-outlined:focus,
+  .ant-input-outlined:focus-within {
+    border: none !important;
+  }
+  input {
+    border-left: 0px;
+    height: 30px;
+    border: none !important;
+  }
+  input:hover {
+    border: none !important;
+  }
+}

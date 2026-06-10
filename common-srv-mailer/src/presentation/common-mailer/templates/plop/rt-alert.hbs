@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width" />
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+    <title>Gama</title>
+    <style>
+      img {
+        border: none;
+        -ms-interpolation-mode: bicubic;
+        max-width: 100%;
+      }
+
+      body {
+        width: 100%;
+        background-color: #f0f0f0;
+        font-family: "Montserrat", sans-serif;
+        -webkit-font-smoothing: antialiased;
+        font-size: 14px;
+        line-height: 1.4;
+        margin: 0;
+        padding: 0;
+        -ms-text-size-adjust: 100%;
+        -webkit-text-size-adjust: 100%;
+      }
+
+      .container {
+        display: block;
+        margin: 0 auto !important;
+        /* makes it centered */
+        max-width: 580px;
+        padding: 10px;
+        width: 580px;
+      }
+
+      .content {
+        box-sizing: border-box;
+        display: block;
+        margin: 0 auto;
+        max-width: 580px;
+        padding: 10px;
+      }
+
+      .main {
+        background: #ffffff;
+        border-radius: 3px;
+        width: 100%;
+      }
+
+      .header {
+        padding: 20px 0;
+      }
+
+      .wrapper {
+        box-sizing: border-box;
+        padding: 20px;
+      }
+
+      .content-block {
+        padding-bottom: 10px;
+        padding-top: 10px;
+      }
+
+      h1,
+      h2,
+      h3,
+      h4 {
+        color: #06090f;
+        font-family: sans-serif;
+        font-weight: 400;
+        line-height: 1.4;
+        margin: 0;
+        margin-bottom: 30px;
+      }
+
+      h1 {
+        font-size: 35px;
+        font-weight: 300;
+        text-align: center;
+        text-transform: capitalize;
+      }
+
+      p,
+      ul,
+      ol {
+        font-family: sans-serif;
+        font-size: 14px;
+        font-weight: normal;
+        margin: 0;
+        margin-bottom: 15px;
+      }
+
+      p li,
+      ul li,
+      ol li {
+        list-style-position: inside;
+        margin-left: 5px;
+      }
+
+      a {
+        color: #000;
+        font-size: 12px;
+      }
+
+      a.btn {
+        color: #000;
+      }
+
+      a.btn:hover {
+        color: #000;
+        color: #000 !important;
+      }
+
+      a:hover {
+        color: #00dc96 !important;
+        text-decoration: underline !important;
+      }
+
+      .last {
+        margin-bottom: 0;
+      }
+
+      .first {
+        margin-top: 0;
+      }
+
+      .align-center {
+        text-align: center;
+      }
+
+      .align-right {
+        text-align: right;
+      }
+
+      .align-left {
+        text-align: left;
+      }
+
+      .clear {
+        clear: both;
+      }
+
+      .mt0 {
+        margin-top: 0;
+      }
+
+      .mb0 {
+        margin-bottom: 0;
+      }
+
+      .preheader {
+        color: transparent;
+        display: none;
+        height: 0;
+        max-height: 0;
+        max-width: 0;
+        opacity: 0;
+        overflow: hidden;
+        mso-hide: all;
+        visibility: hidden;
+        width: 0;
+      }
+
+      .powered-by a {
+        text-decoration: none;
+      }
+
+      hr {
+        border: 0;
+        border-bottom: 1px solid #f6f6f6;
+        margin: 20px 0;
+      }
+
+      .footer_social_media {
+        display: flex;
+        width: 100%;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+      }
+
+      @media all {
+        .ExternalClass {
+          width: 100%;
+        }
+
+        .ExternalClass,
+        .ExternalClass p,
+        .ExternalClass span,
+        .ExternalClass font,
+        .ExternalClass td,
+        .ExternalClass div {
+          line-height: 100%;
+        }
+
+        .apple-link a {
+          color: inherit !important;
+          font-family: inherit !important;
+          font-size: inherit !important;
+          font-weight: inherit !important;
+          line-height: inherit !important;
+          text-decoration: none !important;
+        }
+
+        .btn-primary table td:hover {
+          background-color: #d5075d !important;
+        }
+
+        .btn-primary a:hover {
+          background-color: #d5075d !important;
+          border-color: #d5075d !important;
+        }
+      }
+    </style>
+  </head>
+
+  <body class="">
+    <div
+      style="
+        margin: 0;
+        padding: 0;
+        font-family: 'Montserrat', sans-serif;
+        background-color: #f0f0f0;
+      "
+    >
+      <header style="width: 100%">
+        <img
+          alt=""
+          src="https://visual-resources.s3.us-east-1.amazonaws.com/plop-mails/banner.png"
+          style="width: 100%; height: auto; display: block"
+          class="CToWUd a6T"
+          data-bit="iit"
+          tabindex="0"
+        />
+      </header>
+
+      <section>
+        <p style="margin: 0; margin-bottom: 16px; margin-top: 16px">
+          <strong>Estimados: {{name}}</strong>
+        </p>
+        <p style="margin: 0; margin-bottom: 16px">
+         Le recordamos que la revisión técnica del vehículo con patente <strong>{{plate}}</strong> vence el <strong>{{endDate}}</strong>. Para evitar inconvenientes y asegurar el cumplimiento de la normativa vigente, le recomendamos programar su renovación con anticipación.
+        </p>
+        <p style="margin: 0">
+          Si requiere asistencia o tiene dudas sobre el proceso, puede contactar
+          a su ejecutivo o llamar a nuestro call center al
+          <strong>600 586 8686.</strong>
+        </p>
+      </section>
+      <footer style="margin-top: 20px; text-align: center; padding: 20px">
+        <div style="display: inline-block">
+          <table border="0" cellspacing="0" cellpadding="0">
+            <tr>
+              <td align="center">
+                <table border="0" cellspacing="0" cellpadding="0">
+                  <tr>
+                    <td style="padding: 0 2px 0 2px">
+                      <a
+                        href="https://www.facebook.com/gamarentacarcl/"
+                        target="_blank"
+                        ><img
+                          alt="Facebook"
+                          height="auto"
+                          src="https://visual-resources.s3.us-east-1.amazonaws.com/plop-mails/facebook-icon.png"
+                          style="display: block; height: auto; border: 0"
+                          title="facebook"
+                          width="32"
+                      /></a>
+                    </td>
+                    <td style="padding: 0 2px 0 2px">
+                      <a
+                        href="https://www.instagram.com/gamarentacar/"
+                        target="_blank"
+                        ><img
+                          alt="Instagram"
+                          height="auto"
+                          src="https://visual-resources.s3.us-east-1.amazonaws.com/plop-mails/instagram-icon.png"
+                          style="display: block; height: auto; border: 0"
+                          title="instagram"
+                          width="32"
+                      /></a>
+                    </td>
+                    <td style="padding: 0 2px 0 2px">
+                      <a
+                        href="https://www.linkedin.com/showcase/gama-rent-a-car/"
+                        target="_blank"
+                        ><img
+                          alt="Linkedin"
+                          height="auto"
+                          src="https://visual-resources.s3.us-east-1.amazonaws.com/plop-mails/linkedin-icon.png"
+                          style="display: block; height: auto; border: 0"
+                          title="linkedin"
+                          width="32"
+                      /></a>
+                    </td>
+                    <td style="padding: 0 2px 0 2px">
+                      <a
+                        href="https://www.tiktok.com/@gamarentacar"
+                        target="_blank"
+                        ><img
+                          alt="TikTok"
+                          height="auto"
+                          src="https://visual-resources.s3.us-east-1.amazonaws.com/plop-mails/tiktok-icon.png"
+                          style="display: block; height: auto; border: 0"
+                          title="TikTok"
+                          width="32"
+                      /></a>
+                    </td>
+                  </tr>
+                </table>
+              </td>
+            </tr>
+          </table>
+        </div>
+        <div>
+          <div style="display: inline-block">
+            <table border="0" cellspacing="0" cellpadding="0">
+              <tr>
+                <td align="center">
+                  <table border="0" cellspacing="0" cellpadding="0">
+                    <tr>
+                      <td align="center" style="padding: 10px">
+                        <a
+                          href="https://www.gamarent.cl/terminos-y-condiciones?utm_medium=email&utm_source=mailing&utm_campaign=facturacion"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                          >Términos y condiciones</a
+                        >
+                      </td>
+                      <td align="center" style="padding: 10px">
+                        <a
+                          href="https://www.gamarent.cl/preguntas-frecuentes?utm_medium=email&utm_source=mailing&utm_campaign=facturacion"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                          >Preguntas Frecuentes</a
+                        >
+                      </td>
+                      <td align="center" style="padding: 10px">
+                        <a
+                          href="https://www.gamarent.cl/sucursales?utm_medium=email&utm_source=mailing&utm_campaign=facturacion"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                          >Sucursales</a
+                        >
+                      </td>
+                      <td align="center" style="padding: 10px">
+                        <a
+                          href="https://www.gamarent.cl/promociones-para-arriendo-de-autos?utm_medium=email&utm_source=mailing&utm_campaign=facturacion"
+                          rel="noopener noreferrer"
+                          target="_blank"
+                          >Promociones</a
+                        >
+                      </td>
+                    </tr>
+                  </table>
+                </td>
+              </tr>
+            </table>
+          </div>
+          <table
+            border="0"
+            cellpadding="0"
+            cellspacing="0"
+            role="presentation"
+            width="100%"
+          >
+            <tr>
+              <td
+                class="divider_inner"
+                style="
+                  font-size: 1px;
+                  line-height: 1px;
+                  border-top: 16px solid #ff5f00;
+                "
+              >
+                <span style="word-break: break-word"></span>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

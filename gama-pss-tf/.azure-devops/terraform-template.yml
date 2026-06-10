@@ -1,0 +1,44 @@
+jobs:
+  - job: TerraformJob
+    steps:
+      - script: |
+          echo 'Configure profile for AWS'
+          if [ '$(branch)' = 'develop' ]; then
+            aws configure set aws_access_key_id develop-aws.AWS_ACCESS_KEY_ID --profile default
+            aws configure set aws_secret_access_key develop-aws.AWS_SECRET_ACCESS_KEY --profile default
+          elif [ '$(branch)' = 'testing' ]; then
+            aws configure set aws_access_key_id testing-aws.AWS_ACCESS_KEY_ID --profile default
+            aws configure set aws_secret_access_key testing-aws.AWS_SECRET_ACCESS_KEY --profile default
+          elif [ '$(branch)' = 'release' ]; then
+            aws configure set aws_access_key_id release-aws.AWS_ACCESS_KEY_ID --profile default
+            aws configure set aws_secret_access_key release-aws.AWS_SECRET_ACCESS_KEY --profile default
+          fi
+        displayName: "Configure AWS Profile"
+
+      - script: |
+          echo 'Initializing Terraform...'
+          terraform init
+          terraform validate
+        displayName: "Terraform Init"
+
+      - script: |
+          echo "Planning Terraform changes..."
+          if [ '$(branch)' = 'develop' ]; then
+            terraform plan -var-file="develop.tfvars" -out=tfplan
+          elif [ '$(branch)' = 'testing' ]; then
+            terraform plan -var-file="testing.tfvars" -out=tfplan
+          elif [ '$(branch)' = 'release' ]; then
+            terraform plan -var-file="release.tfvars" -out=tfplan
+          fi
+        displayName: "Terraform Plan"
+
+      - script: |
+          echo "Applying Terraform changes..."
+          if [ '$(branch)' = 'develop' ]; then
+            terraform apply -var-file="develop.tfvars" -auto-approve
+          elif [ '$(branch)' = 'testing' ]; then
+            terraform apply -var-file="testing.tfvars" -auto-approve
+          elif [ '$(branch)' = 'release' ]; then
+            terraform apply -var-file="release.tfvars" -auto-approve
+          fi
+        displayName: "Terraform Apply"

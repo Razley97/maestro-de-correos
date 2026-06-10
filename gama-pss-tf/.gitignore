@@ -1,0 +1,6 @@
+# ignore a
+*.DS_Store
+tmpl/tf/rds_aurora/.terraform/providers/*
+*/.terraform/providers/**
+*/*/*/.terraform/providers/*
+*.terraform/providers/**
