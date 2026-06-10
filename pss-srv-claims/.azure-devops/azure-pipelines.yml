@@ -1,0 +1,73 @@
+trigger:
+  branches:
+    include:
+      - develop
+ # paths:
+ #   exclude:
+ #     - '**/*.yml'
+
+pool:
+  vmImage: ubuntu-latest
+
+variables:
+    - ${{ if eq(variables['Build.SourceBranchName'], 'develop') }}:
+        - name: env
+          value: develop
+    - ${{ if eq(variables['Build.SourceBranchName'], 'testing') }}:
+        - name: env
+          value: testing
+    - ${{ if eq(variables['Build.SourceBranchName'], 'release') }}:
+        - name: env
+          value: release
+    - ${{ if eq(variables['Build.SourceBranchName'], 'main') }}:
+        - name: env
+          value: main
+
+resources:
+  repositories:
+  - repository: DevOps
+    name: DevOps
+    type: git
+    ref: development
+  - repository: self
+
+stages:
+  - template: tmpl/sonarcloud/build-nodejs.yml@DevOps
+    parameters:
+      environment: ${{ variables.env }}
+      install_pkg: npm
+      node_version: 18
+      variablegroups:
+       - name: ${{ variables.env }}-aws
+       - name: pss-srv-claims-env-${{ variables.env }}
+
+
+  - template: tmpl/AWS/eks-deploy.yml@DevOps
+    parameters:
+      dependsOn: "build"
+      environment: ${{ variables.env }}
+      namespace: gama-portal-claims-${{ variables.env }}
+      basePath: "/api"
+      livenessPath: "/status"
+      ingressGroupname: "pss-srv-claims"
+      livenessInitialDelay: "30"
+      livenessPeriodoSeconds: "30"
+      livenessTimeoutSeconds: "30"
+      readinessPath: "/status"
+      readinessInitialDelay: "30"
+      readinessPeriodoSeconds: "30"
+      readinessTimeoutSeconds: "30"
+      ingressEnabled: "false"
+      healthcheckPath: "/status"
+      replicas: "1"
+      cpuBase: "150m"
+      memoryBase: "256Mi"
+      cpuLimit: "350m"
+      memoryLimit: "512Mi"
+      pathValues: "/.azure-devops/helm/values.yml"
+      cluster: "$(AWS_CLUSTER_K8S)"
+      aws_credentials: "${{ variables.AWS_SC }}"
+      type_code: "node"
+      variablegroups:
+        - name: ${{ variables.env }}-aws
+        - name: pss-srv-claims-env-${{ variables.env }}

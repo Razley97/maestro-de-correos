@@ -1,0 +1,88 @@
+table {
+  border-collapse: collapse;
+  width: 100%; /* Puedes mantener el ancho al 100% si lo deseas */
+  table-layout: fixed; /* Cambiado de fixed a auto */
+}
+
+tr,
+td {
+  height: auto; /* Ajustar la altura de la fila automáticamente */
+}
+
+th,
+td {
+  border: 1px solid #1f1f1f;
+  padding: 8px;
+  text-align: center;
+  white-space: normal; /* Evita que el texto se envuelva */
+  overflow: hidden; /* Oculta el contenido desbordado */
+  text-overflow: ellipsis; /* Muestra puntos suspensivos (...) si el contenido se desborda */
+}
+
+body {
+  font-family: Inter;
+  font-size: 10px;
+  padding: 0 40px;
+}
+
+section {
+  padding-top: 34px;
+}
+
+td {
+  color: #1f1f1f;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  background: rgba(255, 255, 255, 0.6);
+  text-align: left;
+}
+
+th {
+  color: #1f1f1f;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  background: #d9d9d9;
+  text-align: left;
+}
+
+.hd-title {
+  color: #fff;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  background: #999;
+  text-align: left;
+}
+
+.hd-third-title {
+  color: #1f1f1f;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+  text-align: left;
+}
+
+.doc-link {
+  color: #ff5f00;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  text-decoration-line: underline;
+  text-align: left;
+}
+
+.doc-img {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: auto; /* Ajusta la altura según sea necesario */
+  background-color: lightgray; /* Color de fondo */
+}
+
+.doc-img img {
+  max-width: 100%;
+  max-height: 100%;
+}

@@ -1,0 +1,15 @@
+{
+  "editor.tabSize": 2,
+  "editor.insertSpaces": true,
+  "editor.autoIndent": "full",
+  "typescript.format.enable": true,
+  "eslint.enable": true,
+  "editor.codeActionsOnSave": {
+    "source.fixAll": "explicit",
+    "source.organizeImports": "explicit"
+  },
+  // "sonarlint.connectedMode.project": {
+  //   "connectionId": "gamaleasing",
+  //   "projectKey": "gamaleasing_pss-srv-claims"
+  // }
+}

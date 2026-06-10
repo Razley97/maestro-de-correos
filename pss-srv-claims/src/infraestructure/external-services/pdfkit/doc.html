@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style type="text/css">
+
+    </style>
+  </head>
+  <body>
+    <section id="page-1">
+      <div style="display: flex; justify-content: space-between">
+        <div class="test">
+          <h1>Denuncia de Siniestro de Vehículo</h1>
+          <p>Id de Seguimiento: {{shortId}}</p>
+        </div>
+        <img
+          src="https://visual-resources.s3.amazonaws.com/Logos_gama_Mobility_NegroXl.png"
+          alt="logo"
+          width="200px"
+        />
+      </div>
+      <table>
+        <tr>
+          <th colspan="5" class="hd-title">Antecedentes Siniestro</th>
+        </tr>
+        <tr>
+          <th colspan="1">Fecha siniestro</th>
+          <th colspan="1">Hora siniestro</th>
+          <th colspan="1">Dirección siniestro</th>
+          <th colspan="1">Región</th>
+          <th colspan="1">Comuna</th>
+        </tr>
+        <tr>
+          <td>{{claimDate}}</td>
+          <td>{{claimTime}}</td>
+          <td>{{claimAddress}}</td>
+          <td>{{regionName}}</td>
+          <td>{{communeName}}</td>
+        </tr>
+
+        <tr>
+          <th colspan="1">Ciudad</th>
+          <th colspan="1">fecha parte</th>
+          <th colspan="1">Número parte</th>
+          <th colspan="2">Unidad policial</th>
+        </tr>
+        <tr>
+          <td>{{city}}</td>
+          <td>{{reportDate}}</td>
+          <td>{{reportId}}</td>
+          <td colspan="2">{{policeUnit}}</td>
+        </tr>
+
+        <tr>
+          <th colspan="1">Alcoholemia</th>
+          <th colspan="1">Lesionados</th>
+          <th colspan="1">Señalética en el lugar</th>
+          <th colspan="2">Licencia de conducir retenida</th>
+        </tr>
+        <tr>
+          <td>{{alcoholTest}}</td>
+          <td>{{peopleInjured}}</td>
+          <td>{{signages}}</td>
+          <td colspan="2">{{isLicenseRetained}}</td>
+        </tr>
+
+        <tr>
+          <th colspan="1">Citación al juzgado</th>
+          <th colspan="1">Fecha citación</th>
+          <th colspan="3">Nombre juzgado</th>
+        </tr>
+        <tr>
+          <td>{{isCitationCourt}}</td>
+          <td>{{courtCitationDate}}</td>
+          <td colspan="3">{{courtName}}</td>
+        </tr>
+        <tr>
+          <th colspan="5" class="hd-title">Descripción siniestro</th>
+        </tr>
+
+        <tr>
+          <th colspan="2">Magnitud</th>
+          <th colspan="3">Causa</th>
+        </tr>
+        <tr>
+          <td id="description-row" colspan="2">{{magnitude}}</td>
+          <td id="description-row" colspan="3">{{cause}}</td>
+        </tr>
+        <tr>
+          <th colspan="5">Relato del siniestro</th>
+        </tr>
+        <tr>
+          <td colspan="5">{{claimDescription}}</td>
+        </tr>
+        <tr>
+          <th colspan="5">Partes o piezas dañadas del vehículo</th>
+        </tr>
+        <tr>
+          <td colspan="5">{{carDamageDescription}}</td>
+        </tr>
+        <tr>
+          <th colspan="5">Otras observaciones</th>
+        </tr>
+        <tr>
+          <td colspan="5">{{anotherObservations}}</td>
+        </tr>
+        <tr>
+          <th colspan="5" class="hd-title">Datos vehículo</th>
+        </tr>
+        <tr>
+          <th colspan="1">Patente</th>
+          <th colspan="1">Marca</th>
+          <th colspan="2">Modelo</th>
+          <th colspan="1">Año</th>
+        </tr>
+        <tr>
+          <td>{{plate}}</td>
+          <td>{{brand}}</td>
+          <td colspan="2">{{model}}</td>
+          <td>{{year}}</td>
+        </tr>
+        <tr>
+          <th colspan="2">Chasis/VIM</th>
+          <th colspan="3">Número de motor</th>
+        </tr>
+        <tr>
+          <td colspan="2">{{chasis}}</td>
+          <td colspan="3">{{motorNumber}}</td>
+        </tr>
+        <tr>
+          <th colspan="5" class="hd-title">Datos declarante</th>
+        </tr>
+        <tr>
+          <th colspan="1">Rut</th>
+          <th colspan="4">Nombre completo declarante</th>
+        </tr>
+        <tr>
+          <td colspan="1">{{declarantIdentifierNumber}}</td>
+          <td colspan="4">{{declarantName}}</td>
+        </tr>
+        <tr>
+          <th colspan="2">Teléfono</th>
+          <th colspan="3">Correo electrónico</th>
+        </tr>
+        <tr>
+          <td colspan="2">{{declarantPhoneNumber}}</td>
+          <td colspan="3">{{declarantEmail}}</td>
+        </tr>
+      </table>
+    </section>
+
+    <div style="page-break-before: always"></div>
+
+    <section id="page-2">
+      <div style="display: flex; justify-content: space-between">
+        <div>
+          <h1>Denuncia de Siniestro de Vehículo</h1>
+          <p>Id de Seguimiento: {{shortId}}</p>
+        </div>
+        <img
+          src="https://visual-resources.s3.amazonaws.com/Logos_gama_Mobility_NegroXl.png"
+          alt="logo"
+          width="200px"
+        />
+      </div>
+
+      <table>
+        <tr>
+          <th colspan="5" class="hd-title">Datos del conductor</th>
+        </tr>
+        <tr>
+          <th colspan="1">Rut</th>
+          <th colspan="4">Nombre completo conductor</th>
+        </tr>
+        <tr>
+          <td colspan="1">{{driverIdentifierNumber}}</td>
+          <td colspan="4">{{driverName}}</td>
+        </tr>
+        <tr>
+          <th colspan="2">Teléfono</th>
+          <th colspan="3">Correo electrónico</th>
+        </tr>
+        <tr>
+          <td colspan="2">{{driverPhoneNumber}}</td>
+          <td colspan="3">{{driverEmail}}</td>
+        </tr>
+        <tr>
+          <th colspan="1">Tipo licencia</th>
+          <th colspan="1">Clase licencia</th>
+          <th colspan="1">Culpable accidente</th>
+          <th colspan="1">Licencia vigente</th>
+          <th colspan="1">Fecha vigencia</th>
+        </tr>
+        <tr>
+          <td>{{driverlicenseType}}</td>
+          <td>{{driverLicenseClass}}</td>
+          <td>{{driverIsGuilty}}</td>
+          <td>{{isValidLicense}}</td>
+          <td>{{licenseEndDate}}</td>
+        </tr>
+      </table>
+        {{thirdPartiesInformation}}
+    </section>
+
+    {{pdfDocumentsSection}}
+
+    {{imgDocumentsSection}}
+
+  </body>
+</html>

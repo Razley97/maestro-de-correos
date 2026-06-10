@@ -1,0 +1,64 @@
+.ant-menu-submenu-selected > .ant-menu-submenu-title,
+:where(.css-dev-only-do-not-override-1adbn6x).ant-menu-light > .ant-menu .ant-menu-submenu-selected > .ant-menu-submenu-title {
+  color: 'red' !important;
+}
+
+div.ant-upload {
+  width: 88%;
+}
+
+.ant-btn css-dev-only-do-not-override-19lbr1u ant-btn-default ant-dropdown-trigger {
+  background-color: red !important;
+}
+
+/* .ant-dropdown-open {
+  background-color: rgba(255, 95, 0, 1) !important;
+} */
+
+.ant-dropdown-open > .anticon-ellipsis {
+  color: white !important;
+}
+
+.menu-icon:hover {
+  color: 'white';
+}
+
+.ant-table-dropdown-menu {
+  background-color: #1f1f1f !important;
+}
+
+.ant-dropdown-menu-item {
+  border-bottom: 1px solid gray;
+  border-radius: 0px !important;
+  height: 40px !important;
+}
+
+.ant-dropdown-menu-title-content {
+  color: #ffffff !important;
+}
+
+.ant-dropdown-menu-title-content:hover {
+  color: rgba(255, 95, 0, 1) !important;
+}
+
+.ant-checkbox-checked .ant-checkbox-inner {
+  background-color: rgba(255, 95, 0, 1);
+  border-color: rgba(255, 95, 0, 1);
+}
+
+.ant-checkbox-checked .ant-checkbox-inner:hover {
+  border-color: rgba(255, 95, 0, 1) !important;
+  background-color: rgba(255, 95, 0, 1) !important;
+}
+
+.ant-checkbox-wrapper .background-hover-dropdown:hover {
+  border-color: rgba(255, 95, 0, 1);
+}
+
+.background-hover-dropdown:hover {
+  background-color: rgba(255, 95, 0, 0.2);
+}
+
+.ant-checkbox-checked {
+  background-color: pink;
+}

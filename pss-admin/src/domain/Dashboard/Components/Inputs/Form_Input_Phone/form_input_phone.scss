@@ -1,0 +1,10 @@
+.phone {
+  background-color: green($color: #000000);
+  .ant-input-group-addon {
+    color: #8c8c8c;
+    background-color: #f5f5f5;
+  }
+  input {
+    border-left: 0px;
+  }
+}

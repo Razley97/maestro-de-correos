@@ -1,0 +1,5 @@
+export enum RolesEnum {
+  PSS_ADMIN = 'PSS_ADMIN',
+  PSS_VISITOR = 'PSS_VISITOR',
+  PSS_ANALYSTS_CLAIMS = 'PSS_ANALYSTS_CLAIMS',
+}
